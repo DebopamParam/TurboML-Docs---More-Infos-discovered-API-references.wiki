@@ -1,4 +1,3 @@
-
 # TurboML Dataset-Related Functions and Classes
 
 This document provides a breakdown of dataset-related functions and classes from the TurboML documentation, including their definitions (implied or explicit) and usage contexts.
@@ -7,7 +6,7 @@ This document provides a breakdown of dataset-related functions and classes from
 
 This module provides convenient access to pre-loaded datasets for quick experimentation and demonstrations.
 
-*   **`FraudDetectionDatasetFeatures()`**
+*   ### **`FraudDetectionDatasetFeatures()`**
 
     ```python
     # Implied Definition (from Quickstart and other examples)
@@ -36,7 +35,7 @@ This module provides convenient access to pre-loaded datasets for quick experime
         *   https://docs.turboml.com/quickstart/#inspecting-data
         *   https://docs.turboml.com/pre_deployment_ml/hyperparameter_tuning/
 
-*   **`FraudDetectionDatasetLabels()`**
+*   ### **`FraudDetectionDatasetLabels()`**
 
     ```python
     # Implied Definition (similar to FraudDetectionDatasetFeatures)
@@ -64,7 +63,7 @@ This module provides convenient access to pre-loaded datasets for quick experime
         *   https://docs.turboml.com/quickstart/#inspecting-data
         *   https://docs.turboml.com/pre_deployment_ml/hyperparameter_tuning/
 
-*   **`CreditCardsDatasetFeatures()`**
+*   ### **`CreditCardsDatasetFeatures()`**
 
     ```python
     # Implied Definition
@@ -85,7 +84,7 @@ This module provides convenient access to pre-loaded datasets for quick experime
     *   **Documentation Links:**
         *   https://docs.turboml.com/wyo_models/native_python_model/
 
-*   **`CreditCardsDatasetLabels()`**
+*   ### **`CreditCardsDatasetLabels()`**
 
     ```python
     # Implied Definition
@@ -105,7 +104,7 @@ This module provides convenient access to pre-loaded datasets for quick experime
     *   **Context:** Used in the "Native Python Models" example.
     *   **Documentation Links:**
         *   https://docs.turboml.com/wyo_models/native_python_model/
-   *  **`PandasHelpers.normalize_df()`**
+   *  ### **`PandasHelpers.normalize_df()`**
         ```python
         # Implied Definition
         class PandasHelpers:
@@ -124,7 +123,7 @@ This module provides convenient access to pre-loaded datasets for quick experime
 
 The `OnlineDataset` class is central to TurboML's streaming data capabilities.
 
-*   **`OnlineDataset.from_pd(...)`**
+*   ### **`OnlineDataset.from_pd(...)`**
 
     ```python
     # From Quickstart
@@ -154,7 +153,7 @@ The `OnlineDataset` class is central to TurboML's streaming data capabilities.
     *   **Documentation Links:**
         *   https://docs.turboml.com/quickstart/#data-ingestion
 
-*   **`OnlineDataset.from_local_dataset(...)`**
+*   ### **`OnlineDataset.from_local_dataset(...)`**
 
     ```python
     # From Native Python Models notebook
@@ -178,7 +177,7 @@ The `OnlineDataset` class is central to TurboML's streaming data capabilities.
     *   **Documentation Links:**
         *   https://docs.turboml.com/wyo_models/native_python_model/
 
-*   **`get_model_inputs(...)`**
+*   ### **`get_model_inputs(...)`**
 
     ```python
     # Implied Definition (consistent across LocalDataset and OnlineDataset)
@@ -198,7 +197,7 @@ The `OnlineDataset` class is central to TurboML's streaming data capabilities.
     *   **Documentation Links:**
         *   https://docs.turboml.com/quickstart/#run-streaming-ml-jobs
 
-*   **`get_model_labels(...)`**
+*   ### **`get_model_labels(...)`**
 
     ```python
     # Implied Definition (consistent across LocalDataset and OnlineDataset)
@@ -217,7 +216,7 @@ The `OnlineDataset` class is central to TurboML's streaming data capabilities.
     *   **Documentation Links:**
         *   https://docs.turboml.com/quickstart/#run-streaming-ml-jobs
 
-*   **`add_pd(...)`**
+*   ### **`add_pd(...)`**
 
     ```python
     # Implied Definition
@@ -236,7 +235,7 @@ The `OnlineDataset` class is central to TurboML's streaming data capabilities.
     *   **Documentation Links:**
         *   https://docs.turboml.com/general_examples/stream_dataset_online/
 
-*   **`sync_features()`**
+*   ### **`sync_features()`**
 
     ```python
     # Implied Definition
@@ -253,7 +252,7 @@ The `OnlineDataset` class is central to TurboML's streaming data capabilities.
     *   **Documentation Links:**
         *   https://docs.turboml.com/general_examples/stream_dataset_online/
 
-*   **`feature_engineering`**
+*   ### **`feature_engineering`**
 
     ```python
     # Implied Definition
@@ -273,7 +272,7 @@ The `OnlineDataset` class is central to TurboML's streaming data capabilities.
     *   **Context:** Central to the feature engineering process.
     *   **Documentation Links:**
         *   https://docs.turboml.com/quickstart/#feature-engineering
-*   **`preview_df`**
+*   ### **`preview_df`**
     ```python
     # Implied Definition
     class OnlineDataset:
@@ -289,7 +288,7 @@ The `OnlineDataset` class is central to TurboML's streaming data capabilities.
     * **Documentation Links:**
         *   https://docs.turboml.com/wyo_models/pysad_example/
 
-*   **`input_df`**
+*   ### **`input_df`**
     ```python
     # Implied Definition
     class OnlineDataset:
@@ -305,7 +304,7 @@ The `OnlineDataset` class is central to TurboML's streaming data capabilities.
     * **Documentation Links:**
         *   https://docs.turboml.com/non_numeric_inputs/image_input/
 
-*   **`to_ibis()`**
+*   ### **`to_ibis()`**
     ```python
     # Implied Definition
     class OnlineDataset:
@@ -320,7 +319,7 @@ The `OnlineDataset` class is central to TurboML's streaming data capabilities.
     * **Documentation Links:**
         *   https://docs.turboml.com/feature_engineering/advanced/ibis_quickstart/
 
-*   **`protobuf_cls`**
+*   ### **`protobuf_cls`**
     ```python
     # Implied Definition
     class OnlineDataset:
@@ -341,7 +340,7 @@ The `OnlineDataset` class is central to TurboML's streaming data capabilities.
     * **Documentation Links:**
         *   https://docs.turboml.com/general_examples/stream_dataset_online/
 
-*   **`registered_schema`**
+*   ### **`registered_schema`**
     ```python
     # Implied Definition
     class OnlineDataset:
@@ -366,7 +365,7 @@ The `OnlineDataset` class is central to TurboML's streaming data capabilities.
 
 The `LocalDataset` class is used for working with data locally, typically in batch mode.
 
-*   **`LocalDataset.from_pd(...)`**
+*   ### **`LocalDataset.from_pd(...)`**
 
     ```python
     # From Image Processing notebook
@@ -387,10 +386,10 @@ The `LocalDataset` class is used for working with data locally, typically in bat
     *   **Documentation Links:**
         *   https://docs.turboml.com/llms/image_embeddings/
 
-*   **`get_model_inputs(...)`** (Same as `OnlineDataset`)
-*   **`get_model_labels(...)`** (Same as `OnlineDataset`)
+*   ### **`get_model_inputs(...)`** (Same as `OnlineDataset`)
+*   ### **`get_model_labels(...)`** (Same as `OnlineDataset`)
 
-*   **`to_online(...)`**
+*   ### **`to_online(...)`**
 
     ```python
     # Implied Definition
@@ -412,7 +411,7 @@ The `LocalDataset` class is used for working with data locally, typically in bat
     *   **Documentation Links:**
         *   https://docs.turboml.com/non_numeric_inputs/string_encoding/
 
-*   **`dataframe`**
+*   ### **`dataframe`**
     ```python
     # Implied Definition
     class LocalDataset:
@@ -435,7 +434,7 @@ The `LocalDataset` class is used for working with data locally, typically in bat
 
 These functions provide utility for interacting with datasets and TurboML's features.
 
-*   **`tb.get_features(...)`**
+*   ### **`tb.get_features(...)`**
 
     ```python
     # From Quickstart
@@ -453,7 +452,7 @@ These functions provide utility for interacting with datasets and TurboML's feat
     *   **Documentation Links:**
         *   https://docs.turboml.com/quickstart/#fetch-data
 
-*   **`tb.get_timestamp_formats()`**
+*   ### **`tb.get_timestamp_formats()`**
 
     ```python
     # From Quickstart
@@ -469,7 +468,7 @@ These functions provide utility for interacting with datasets and TurboML's feat
     *   **Documentation Links:**
         *   https://docs.turboml.com/quickstart/#add-feature-definitions
 
-*   **`tb.retrieve_features(...)`**
+*   ### **`tb.retrieve_features(...)`**
 
     ```python
     # From Introduction
@@ -488,7 +487,7 @@ These functions provide utility for interacting with datasets and TurboML's feat
     *   **Documentation Links:**
         *   https://docs.turboml.com/intro/#feature-retrieval
 
-*   **`tb.datasets.PandasHelpers.normalize_df(...)`**
+*   ### **`tb.datasets.PandasHelpers.normalize_df(...)`**
 
     ```python
     # From Stream Dataset to Deployed Models
@@ -512,7 +511,7 @@ These functions provide utility for interacting with datasets and TurboML's feat
 
 The `DataSource` class and related functions are used for advanced feature engineering with Ibis.
 
-*   **`tb.register_source(...)`**
+*   ### **`tb.register_source(...)`**
 
     ```python
     # From Ibis Feature Engineering
@@ -530,7 +529,7 @@ The `DataSource` class and related functions are used for advanced feature engin
     *   **Documentation Links:**
         *   https://docs.turboml.com/feature_engineering/advanced/ibis_feature_engineering/
 
-*   **`DataSource(...)`**
+*   ### **`DataSource(...)`**
 
     ```python
     # From Ibis Feature Engineering
@@ -565,7 +564,7 @@ The `DataSource` class and related functions are used for advanced feature engin
     *   **Documentation Links:**
         *   https://docs.turboml.com/feature_engineering/advanced/ibis_feature_engineering/
 
-*   **`tb.IbisFeatureEngineering.get_ibis_table(...)`**
+*   ### **`tb.IbisFeatureEngineering.get_ibis_table(...)`**
 
     ```python
     # From Ibis Feature Engineering
