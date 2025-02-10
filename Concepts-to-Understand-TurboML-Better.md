@@ -36,7 +36,7 @@ gRPC is a high-performance, open-source Remote Procedure Call (RPC) framework. I
 - **Custom Model Serving (BYOM):** The "TF-IDF Example" and "ResNet Example" notebooks demonstrate using gRPC to interact with custom models deployed as gRPC servers. TurboML provides a `tb.GRPCClient` class to facilitate this.
 - **Reference:** "Here we use the **upload_df** method provided by the **OnlineDataset** class to upload data to a registered dataset. This method internally uploads the data using the **Arrow Flight Protocol** over gRPC." in [[Stream Dataset to Deployed Models](https://docs.turboml.com/general_examples/stream_dataset_online/)](https://docs.turboml.com/general_examples/stream_dataset_online/)
 
-# **In Summary, within TurboML:**
+### **In Summary, within TurboML:**
 
 1. **Data is often represented using PyArrow's efficient in-memory format.** This makes data processing and transfer faster.
 2. **gRPC provides the communication framework.** It allows different parts of TurboML (and your custom code) to talk to each other, even if they are running on different machines.
